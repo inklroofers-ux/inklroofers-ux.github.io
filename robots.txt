@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dody4714.github.io/inkl-roofers/sitemap.xml
+Sitemap: https://inklroofers-ux.github.io/sitemap.xml
