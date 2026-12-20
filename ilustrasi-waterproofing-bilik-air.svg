@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16274a"/><stop offset="1" stop-color="#0b1530"/></linearGradient>
+<pattern id="tiles" width="44" height="26" patternUnits="userSpaceOnUse"><rect width="44" height="26" fill="#b85a33"/><path d="M0 26 Q22 9 44 26" fill="none" stroke="#8a3f20" stroke-width="3"/><path d="M22 0 V13" stroke="#8a3f20" stroke-width="2"/></pattern>
+<pattern id="zink" width="28" height="40" patternUnits="userSpaceOnUse"><rect width="28" height="40" fill="#aab4c4"/><rect x="0" width="7" height="40" fill="#7b879a"/></pattern>
+<pattern id="jubin" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="#f4f6f9"/><path d="M0 0H50M0 0V50" stroke="#c4ccd8" stroke-width="3"/></pattern>
+
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+
+<rect x="80" y="430" width="640" height="80" fill="#9a9fa8"/>
+<rect x="80" y="150" width="60" height="280" fill="#cfc4ab"/>
+<rect x="660" y="150" width="60" height="280" fill="#cfc4ab"/>
+<path d="M140 180 V416 H660 V180" fill="none" stroke="#4e8fd0" stroke-width="14" stroke-linejoin="round"/>
+<rect x="147" y="372" width="506" height="38" fill="url(#jubin)"/>
+<rect x="147" y="180" width="30" height="192" fill="url(#jubin)"/>
+<rect x="623" y="180" width="30" height="192" fill="url(#jubin)"/>
+<rect x="372" y="364" width="56" height="12" rx="4" fill="#7b879a"/>
+<path d="M384 376 h32 v40 h-32z" fill="#aab4c4"/>
+<path d="M400 416 V510" stroke="#aab4c4" stroke-width="30"/>
+<path transform="translate(250 352) scale(0.8)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#5db7f2"/><path transform="translate(300 344) scale(0.6)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#5db7f2"/><path transform="translate(520 350) scale(0.75)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#5db7f2"/>
+<path d="M400 120 v70" stroke="#c9d1e0" stroke-width="10" stroke-linecap="round"/>
+<path d="M370 120 h60" stroke="#c9d1e0" stroke-width="10" stroke-linecap="round"/>
+<path transform="translate(400 230) scale(0.7)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#5db7f2"/><path transform="translate(400 272) scale(0.7)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#5db7f2"/>
+<g transform="translate(690 470)"><circle r="30" fill="#25d366"/><path d="M-13 1 l9 10 18 -20" fill="none" stroke="#06210f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+<g transform="translate(24 24)"><rect width="132" height="36" rx="18" fill="#d6b56d"/><text x="66" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#1a1405">ILUSTRASI</text></g>
+</svg>

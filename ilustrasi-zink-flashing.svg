@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16274a"/><stop offset="1" stop-color="#0b1530"/></linearGradient>
+<pattern id="tiles" width="44" height="26" patternUnits="userSpaceOnUse"><rect width="44" height="26" fill="#b85a33"/><path d="M0 26 Q22 9 44 26" fill="none" stroke="#8a3f20" stroke-width="3"/><path d="M22 0 V13" stroke="#8a3f20" stroke-width="2"/></pattern>
+<pattern id="zink" width="28" height="40" patternUnits="userSpaceOnUse"><rect width="28" height="40" fill="#aab4c4"/><rect x="0" width="7" height="40" fill="#7b879a"/></pattern>
+<pattern id="jubin" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="#f4f6f9"/><path d="M0 0H50M0 0V50" stroke="#c4ccd8" stroke-width="3"/></pattern>
+
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<path d="M364 181 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M454 211 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M425 208 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M55 140 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M531 167 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M508 87 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M284 107 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M323 156 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M47 103 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M185 207 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M438 94 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M455 91 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M361 89 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M41 201 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M149 102 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M551 201 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M190 214 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M320 172 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M146 211 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M399 215 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M505 115 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M228 95 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+<rect x="560" y="60" width="240" height="540" fill="#ece4d2"/>
+<path d="M560 60 V600" stroke="#cfc4ab" stroke-width="6"/>
+<polygon points="40,470 560,250 560,340 40,560" fill="url(#zink)" stroke="#7b879a" stroke-width="4"/>
+<polygon points="470,320 560,282 590,282 590,322 560,322 560,352 470,358" fill="#d6b56d"/>
+<path d="M470 338 L560 302" stroke="#b8963f" stroke-width="3"/>
+<path d="M500 250 C510 280 500 300 470 320" fill="none" stroke="#5db7f2" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 8"/>
+<path d="M400 380 C340 410 280 430 220 456" fill="none" stroke="#5db7f2" stroke-width="6" stroke-linecap="round"/>
+<path d="M234 444 l-16 13 20 4" fill="none" stroke="#5db7f2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<g transform="translate(24 24)"><rect width="132" height="36" rx="18" fill="#d6b56d"/><text x="66" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#1a1405">ILUSTRASI</text></g>
+</svg>

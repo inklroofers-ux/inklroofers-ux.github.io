@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16274a"/><stop offset="1" stop-color="#0b1530"/></linearGradient>
+<pattern id="tiles" width="44" height="26" patternUnits="userSpaceOnUse"><rect width="44" height="26" fill="#b85a33"/><path d="M0 26 Q22 9 44 26" fill="none" stroke="#8a3f20" stroke-width="3"/><path d="M22 0 V13" stroke="#8a3f20" stroke-width="2"/></pattern>
+<pattern id="zink" width="28" height="40" patternUnits="userSpaceOnUse"><rect width="28" height="40" fill="#aab4c4"/><rect x="0" width="7" height="40" fill="#7b879a"/></pattern>
+<pattern id="jubin" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="#f4f6f9"/><path d="M0 0H50M0 0V50" stroke="#c4ccd8" stroke-width="3"/></pattern>
+
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<path d="M287 90 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M516 79 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M435 118 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M101 136 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M86 126 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M109 82 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M357 177 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M147 99 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M499 193 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M464 122 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M743 76 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M661 108 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M161 85 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M276 176 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M187 146 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M507 118 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M443 78 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M102 97 l-8 22" stroke="#5db7f2" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+<polygon points="90,330 330,230 730,300 490,410" fill="#9a9fa8"/>
+<polygon points="90,330 490,410 490,470 90,390" fill="#767b84"/>
+<polygon points="490,410 730,300 730,360 490,470" fill="#686d75"/>
+<polygon points="90,330 330,230 520,263 280,368" fill="#4e8fd0"/>
+<polygon points="90,330 280,368 280,380 90,342" fill="#3a74ad"/>
+<path d="M90 342 L280 380 M90 352 L280 390" stroke="#3a74ad" stroke-width="4" opacity=".7"/>
+<g transform="translate(500 250) rotate(-22)">
+<rect x="-70" y="-22" width="140" height="44" rx="20" fill="#f1e2b8" stroke="#d6b56d" stroke-width="4"/>
+<path d="M0 -22 V-50 L50 -90 V-130" fill="none" stroke="#c9d1e0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="-195" width="20" height="70" rx="8" fill="#d6b56d"/>
+</g>
+<path transform="translate(200 300) scale(0.7)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#bfe3fb"/><path transform="translate(260 286) scale(0.6)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#bfe3fb"/><path transform="translate(340 276) scale(0.65)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#bfe3fb"/>
+
+<g transform="translate(24 24)"><rect width="132" height="36" rx="18" fill="#d6b56d"/><text x="66" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#1a1405">ILUSTRASI</text></g>
+</svg>

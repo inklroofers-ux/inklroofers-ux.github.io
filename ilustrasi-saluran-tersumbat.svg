@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16274a"/><stop offset="1" stop-color="#0b1530"/></linearGradient>
+<pattern id="tiles" width="44" height="26" patternUnits="userSpaceOnUse"><rect width="44" height="26" fill="#b85a33"/><path d="M0 26 Q22 9 44 26" fill="none" stroke="#8a3f20" stroke-width="3"/><path d="M22 0 V13" stroke="#8a3f20" stroke-width="2"/></pattern>
+<pattern id="zink" width="28" height="40" patternUnits="userSpaceOnUse"><rect width="28" height="40" fill="#aab4c4"/><rect x="0" width="7" height="40" fill="#7b879a"/></pattern>
+<pattern id="jubin" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="#f4f6f9"/><path d="M0 0H50M0 0V50" stroke="#c4ccd8" stroke-width="3"/></pattern>
+
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+
+<g transform="translate(60 40)"><path d="M150 140 V340 Q150 440 260 440 H440 Q540 440 540 340 V300 M540 340 V320 H700" fill="none" stroke="#aab4c4" stroke-width="64" stroke-linejoin="round"/>
+<path d="M150 140 V340 Q150 440 260 440 H440 Q540 440 540 340 V320 H700" fill="none" stroke="#c4cdd9" stroke-width="16" stroke-linejoin="round" opacity=".5"/>
+<ellipse cx="330" cy="440" rx="62" ry="26" fill="#6b4a2b"/>
+<circle cx="300" cy="432" r="12" fill="#86603a"/><circle cx="352" cy="448" r="10" fill="#86603a"/>
+<path d="M150 200 V330" stroke="#5db7f2" stroke-width="14" stroke-linecap="round" opacity=".7"/>
+<g transform="translate(150 105)">
+<rect x="-10" y="-50" width="20" height="80" rx="8" fill="#d6b56d"/>
+<path d="M-48 46 Q0 0 48 46 Z" fill="#c0392b"/>
+</g>
+<g transform="translate(330 440)"><circle r="74" fill="none" stroke="#d6b56d" stroke-width="4" stroke-dasharray="9 8"/></g></g>
+
+<g transform="translate(24 24)"><rect width="132" height="36" rx="18" fill="#d6b56d"/><text x="66" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#1a1405">ILUSTRASI</text></g>
+</svg>

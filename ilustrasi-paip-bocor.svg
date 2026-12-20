@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16274a"/><stop offset="1" stop-color="#0b1530"/></linearGradient>
+<pattern id="tiles" width="44" height="26" patternUnits="userSpaceOnUse"><rect width="44" height="26" fill="#b85a33"/><path d="M0 26 Q22 9 44 26" fill="none" stroke="#8a3f20" stroke-width="3"/><path d="M22 0 V13" stroke="#8a3f20" stroke-width="2"/></pattern>
+<pattern id="zink" width="28" height="40" patternUnits="userSpaceOnUse"><rect width="28" height="40" fill="#aab4c4"/><rect x="0" width="7" height="40" fill="#7b879a"/></pattern>
+<pattern id="jubin" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="#f4f6f9"/><path d="M0 0H50M0 0V50" stroke="#c4ccd8" stroke-width="3"/></pattern>
+
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+
+<rect x="0" y="0" width="800" height="600" fill="url(#bg)"/>
+<rect x="60" y="250" width="680" height="54" rx="10" fill="#d4dbe6"/>
+<rect x="60" y="250" width="680" height="14" rx="7" fill="#f2f5f9" opacity=".7"/>
+<rect x="368" y="236" width="64" height="82" rx="10" fill="#7b879a"/>
+<path d="M432 262 C470 240 500 230 530 228 M432 276 C480 270 520 280 560 300 M432 290 C470 312 495 340 505 370" fill="none" stroke="#5db7f2" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 12"/>
+<path transform="translate(400 360) scale(1.1)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#5db7f2"/><path transform="translate(400 420) scale(0.9)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#5db7f2"/><path transform="translate(400 470) scale(0.7)" d="M0 -16 C6 -6 10 0 10 6 A10 10 0 0 1 -10 6 C-10 0 -6 -6 0 -16Z" fill="#5db7f2"/>
+<ellipse cx="400" cy="520" rx="90" ry="14" fill="#2f5f8f" opacity=".7"/>
+<g transform="translate(170 420) rotate(-30)">
+<rect x="-12" y="-6" width="150" height="24" rx="12" fill="#d6b56d"/>
+<path d="M-12 6 m-34 0 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0 M-30 -8 h24 v28 h-24z" fill="#d6b56d" fill-rule="evenodd"/>
+<rect x="-34" y="-10" width="28" height="32" fill="#16274a"/>
+</g>
+
+<g transform="translate(24 24)"><rect width="132" height="36" rx="18" fill="#d6b56d"/><text x="66" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#1a1405">ILUSTRASI</text></g>
+</svg>
